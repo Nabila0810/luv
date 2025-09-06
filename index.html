@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Heart Rate Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Pendeteksi Detak Jantung</h1>
+        <div id="status-text">Menyalakan webcam...</div> 
+        <div class="monitor">
+            <div class="heart-icon" id="heart-icon">❤</div>
+            <div class="bpm-display">
+                <span id="bpm-value">--</span> BPM
+            </div>
+            <canvas id="graph-canvas"></canvas>
+        </div>
+        <div class="instructions">
+            <p><strong>Petunjuk:</strong> Tutup lensa webcam sepenuhnya dengan jari telunjuk. Tetap diam dan jangan menekan terlalu keras.</p>
+        </div>
+        <video id="webcam-feed" playsinline autoplay></video>
+        <canvas id="processing-canvas" style="display: none;"></canvas>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
